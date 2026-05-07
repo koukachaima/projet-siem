@@ -1,0 +1,20 @@
+﻿# Fichiers VM (trop lourds pour GitHub)
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+
+# Snapshots et logs
+Snapshots/
+*.sav
+*.log
+Logs/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
